@@ -1,0 +1,30 @@
+import BusinessSolutions from "@/components/BusnessSolution";
+import CTASection from "@/components/CTASection";
+import FAQSection from "@/components/FAQSection";
+import Footer from "@/components/Footer";
+import FeaturesSection from "@/components/Freatures";
+import FeaturesSection2 from "@/components/Freatures2";
+import HeroSection from "@/components/HeroSection";
+import LoanManagement from "@/components/LoanManagement";
+import Navbar from "@/components/Navbar";
+import BannerSlider from "@/components/heroTest";
+import FeaturesSection3 from "@/components/Features3";
+import WhyChooseUs from "@/components/WhyChooseUs";
+import Testimonial from "@/components/Testimonial";
+
+export default function Home() {
+  return (
+    <>
+      <Navbar />
+      <HeroSection />
+      <FeaturesSection />
+      <FeaturesSection2 />
+      <FeaturesSection3 />
+      <WhyChooseUs />
+      <Testimonial />
+      <FAQSection />
+      <CTASection />
+      <Footer />
+    </>
+  )
+}
